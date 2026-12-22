@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light" data-theme-mode="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>06 · 匹配理论、择校与市场设计 · 博士微观经济学 I：机制设计与信息 · 51Invest</title><meta name="description" content="掌握 Gale–Shapley 延迟接受算法与稳定匹配；理解 TTC、择校与肾脏交换市场设计；分析策略防性、公平与效率的权衡"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://curriculum.51invest.com/courses/p4-601/6/"><link rel="alternate" hreflang="zh-CN" href="https://curriculum.51invest.com/courses/p4-601/6/" />
+    <link rel="alternate" hreflang="en" href="https://curriculum.51invest.com/en/courses/p4-601/6/" />
+    <link rel="alternate" hreflang="x-default" href="https://curriculum.51invest.com/courses/p4-601/6/" /><link rel="alternate" type="application/rss+xml" title="巫妖投资 RSS" href="https://51invest.com/rss.xml"><meta property="og:site_name" content="51invest"><meta property="og:type" content="article"><meta property="og:title" content="06 · 匹配理论、择校与市场设计 · 博士微观经济学 I：机制设计与信息 · 51Invest"><meta property="og:description" content="掌握 Gale–Shapley 延迟接受算法与稳定匹配；理解 TTC、择校与肾脏交换市场设计；分析策略防性、公平与效率的权衡"><meta property="og:url" content="https://curriculum.51invest.com/courses/p4-601/6/"><meta property="og:image" content="https://51invest.com/_astro/main.DikbKqdM.png"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="06 · 匹配理论、择校与市场设计 · 博士微观经济学 I：机制设计与信息 · 51Invest"><meta name="twitter:description" content="掌握 Gale–Shapley 延迟接受算法与稳定匹配；理解 TTC、择校与肾脏交换市场设计；分析策略防性、公平与效率的权衡"><meta name="twitter:image" content="https://51invest.com/_astro/main.DikbKqdM.png"><meta property="article:section" content="开放课程"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"51invest","url":"https://51invest.com/","logo":"https://51invest.com/_astro/main.DikbKqdM.png","sameAs":["https://github.com/51invest"],"@id":"https://51invest.com/#organization"},{"@type":"WebSite","name":"51invest","url":"https://51invest.com/","inLanguage":"zh-CN","publisher":{"@id":"https://51invest.com/#organization"},"@id":"https://curriculum.51invest.com/courses/p4-601/6/#website"}]}</script><link rel="icon" type="image/png" href="/_astro/neutral-128.BcBM7PSp.png"><script>
+  (() => {
+    const root = document.documentElement;
+    const readCookie = key => {
+      try {
+        return document.cookie.split('; ').find(value => value.startsWith(`51invest-${key}=`))?.split('=').slice(1).join('=') ?? null;
+      } catch {
+        return null;
+      }
+    };
+    const readLocal = key => {
+      try {
+        return localStorage.getItem(`51invest-${key}`);
+      } catch {
+        return null;
+      }
+    };
+    const storedTheme = readCookie('theme') || readLocal('theme');
+    const mode = ['light', 'dark', 'auto'].includes(storedTheme) ? storedTheme : 'auto';
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      root.dataset.theme = mode === 'auto' ? (media.matches ? 'dark' : 'light') : mode;
+      root.dataset.themeMode = mode;
+    };
+    apply();
+    media.addEventListener('change', () => {
+      if (root.dataset.themeMode === 'auto') apply();
+    });
+    // Cross-subdomain language preference: on a site root, honour the shared
+    // English preference once; explicit /en/ links and the language switch keep working.
+    try {
+      const storedLanguage = readCookie('language');
+      if (storedLanguage === 'en' && location.pathname === '/' && !location.search.includes('noredirect')) {
+        location.replace(`/en/${location.search}${location.hash}`);
+      }
+    } catch {
+      /* Navigation must never fail because storage is unavailable. */
+    }
+  })();
+</script><script>
+      (() => {
+        const host = location.hostname;
+        if (host === 'www.51invest.com' || (host === '51invest.com' && location.protocol === 'http:')) {
+          location.replace(`https://51invest.com/${location.pathname}${location.search}${location.hash}`);
+        }
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.wLBjlFPc.css"></head> <body>  <a class="skip-link" href="#main">跳到正文</a> <header class="site-header"> <div class="container core-header-inner"> <a class="brand" href="/" aria-label="经济与金融课程 · 51Invest"> <span class="brand-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="34px" width="34" height="34" alt class="mascot" loading="eager" fetchpriority="high" decoding="async"></span> <span class="brand-copy"> <span class="brand-name">经济与金融课程</span> <span class="brand-caption">51INVEST</span> </span> </a> <nav class="core-desktop-nav" aria-label="全站导航"> <a class="core-nav-link" href="https://51invest.com/"> 首页 </a><a class="core-nav-link" href="https://economics.51invest.com/"> 经济学 </a><a class="core-nav-link" href="https://finance.51invest.com/"> 金融 </a><a class="core-nav-link" href="https://invest.51invest.com/"> 投资 </a><a class="core-nav-link" href="https://history.51invest.com/"> 历史 </a><a class="core-nav-link active" href="/" aria-current="page"> 课程 </a><a class="core-nav-link" href="https://charts.51invest.com/"> 图表 </a><a class="core-nav-link" href="https://ai.51invest.com/"> AI 工具 </a><a class="core-nav-link" href="https://nav.51invest.com/"> 导航 </a> </nav> <div class="core-header-tools"> <a class="icon-button" href="/en/courses/p4-601/6/" hreflang="en" lang="en" data-language-link="en" aria-label="Switch to English" title="Switch to English"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>     <path d="M4 5h10"></path><path d="M9 3v2"></path><path d="M6 5c0 5 3 8 8 9"></path><path d="M12 11c-1 4-4 7-8 8"></path><path d="m14 20 4-10 4 10"></path><path d="M15.5 17h5"></path>            </svg> <span>EN</span> </a> <button class="icon-button theme-button" type="button" data-theme-toggle aria-label="切换主题" title="切换主题" data-label-auto="主题：跟随系统" data-label-light="主题：浅色" data-label-dark="主题：深色"> <span class="theme-icon" data-theme-icon="auto"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>        <circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor" stroke="none"></path>         </svg></span> <span class="theme-icon" data-theme-icon="light"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>       <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>          </svg></span> <span class="theme-icon" data-theme-icon="dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>           </svg></span> <span class="theme-text" data-theme-text="auto">自动</span> <span class="theme-text" data-theme-text="light">浅色</span> <span class="theme-text" data-theme-text="dark">深色</span> </button> </div> </div> </header> <main id="main" class="site-main" data-pagefind-body>  <section class="page-hero curriculum-session-hero"> <div class="container curriculum-reading-width"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <a href="https://51invest.com/" data-main-home>首页</a> <span class="sep">/</span> <a href="/">开放课程体系</a> <span class="sep">/</span> <a href="/courses/p4-601/">P4-601</a> <span class="sep">/</span> <span aria-current="page">第 6 讲</span> </nav> <p class="eyebrow" style="margin-top:22px">P4-601 · 第 6 / 8</p> <h1>匹配理论、择校与市场设计</h1> <p class="lede">博士微观经济学 I：机制设计与信息 · 32 分钟 · 2 道练习</p> <div class="curriculum-progress" data-course="P4-601" data-session="6" data-done-label="本讲已标记完成（仅存本机）" data-todo-label="标记本讲已完成（仅存本机）" data-saved-label="学习进度只保存在浏览器 localStorage，不创建账号、不上传服务器。"> <button type="button" id="curriculum-progress-toggle" class="button secondary">标记本讲已完成（仅存本机）</button> <span id="curriculum-progress-status" class="curriculum-meta" aria-live="polite"></span> </div> <div class="curriculum-panel curriculum-objectives-box"> <h2>本讲目标</h2> <ul class="curriculum-outcomes"> <li>掌握 Gale–Shapley 延迟接受算法与稳定匹配</li><li>理解 TTC、择校与肾脏交换市场设计</li><li>分析策略防性、公平与效率的权衡</li> </ul> </div> <p class="curriculum-meta"> AI 审校（ai-only）· 非人工同行评议 · 非学位 · 审校摘要  <code>146eee3954d1b230…</code> </p> </div> </section> <article class="section curriculum-session-article"> <div class="container curriculum-reading-width"> <div class="article-body curriculum-body"><h2 id="section-1">本讲导读</h2>
+<p>匹配理论设计无价格转移的双边或多边配对机制：学生—学校、住院医—医院、肾脏交换。Gale–Shapley 延迟接受（DA）产生稳定匹配：不存在私奔对；学生提议 DA 是策略防的、稳定性对双方最优；TTC（Top Trading Cycles）保证个体理性、帕累托有效与策略防，适用于产权约束的交换。本讲介绍匹配理论、择校与市场设计。</p>
+<h2 id="section-2">核心概念</h2>
+<p><strong>Gale–Shapley 与稳定匹配</strong>：稳定匹配：不存在一配对双方都更偏好彼此而非现匹配；Gale–Shapley 延迟接受：学生提议或学校提议；学生提议 DA 结果对学生最优稳定匹配、对学校最差稳定匹配；学校提议相反；策略性：学生提议 DA 策略防（学生真实申报最优）；学校提议 DA 不策略防；稳定匹配存在性（Lone Wolf/Daley）；乡村医院定理；匹配与效率：稳定≠帕累托有效（TTC）；延迟接受计算与规模；择校：学生提议 DA、学区、优先权、平权、配额；波士顿机制、纽约、芝加哥、丹佛、新奥尔良；策略防性减少博弈；公平与优先权；多对一匹配、医院—住院医（NRMP）；匹配与劳动市场（耦合问题）。<strong>TTC、择校与肾脏交换</strong>：TTC（Top Trading Cycles）：每个物品有初始产权，每人指向最想要的房屋、房屋指向所有者，形成环，环内交换并移除，重复；TTC 个体理性（不差于初始）、帕累托有效、策略防；房屋交换（Shapley–Scarf）；择校与 TTC 差异：学校无初始产权，TTC 不适用或需调整；肾脏交换：患者—供体配对，相容性与伦理（禁止器官买卖）；链条与环，非定向供体、捐赠链；同时性与退出；肾脏交换的匹配算法；市场设计伦理与法律；相关：分配、难民安置、助学金、奖学金、教师分配；市场设计原则：厚度（吸引参与者）、安全（不伤害）、速度、简化、避免拥挤（无价格市场）；市场失败与再设计（Roth）；匹配实证：波士顿机制改革、纽约高中匹配改革、NRMP；策略防与公平权衡；平权行动与配额的社会成本；匹配与价格（价格机制不可用）。<strong>常见误区</strong>：稳定=帕累托有效；学生提议 DA 对所有人最优；TTC 可用于无产权择校；策略防=公平。<strong>总结</strong>：Gale–Shapley 产生稳定匹配，学生提议 DA 策略防且学生最优；TTC 保证个体理性、帕累托有效与策略防但依赖初始产权；择校与肾脏交换需权衡策略防、公平、效率与伦理，市场设计通过厚度、安全与简化提升匹配。</p>
+<h2 id="section-3">模型与推导</h2>
+<p><strong>DA 与策略防</strong>：学生 3 人，学校 A 容量 1、B 容量 2；所有学生偏好 A 优先于 B；DA：学生同时申请 A；A 保留 1 人、拒绝 2 人；被拒者申请 B，B 容量 2 接收；结果 1 人去 A、2 人去 B；无人被拒到无处；若学生策略性申报：知道自己排位低，若只报 B 可直接录取，但真实申报不差；策略防；若学校 A 容量 1、学生偏好：s1:A&gt;B，s2:B&gt;A，s3:A&gt;B；DA：s1,s3申A，s2申B；A 按优先权取 s1，拒 s3；s3申B，B 收 s3；结果 s1-A,s2-B,s3-B；稳定；若 s1 与 s3 互换？; 乡村医院定理：任一稳定匹配中未匹配者集合相同；若某医院在某个稳定匹配中空缺，在其他稳定匹配也空缺。<strong>TTC</strong>：3 人房屋 A、B、C；偏好：1 喜欢 B，2 喜欢 C，3 喜欢 A；环 1→B→2→C→3→A→1；三人循环交换，每人得第一选择，TTC 一步完成；个体理性、帕累托有效、策略防；若有 4 人、偏好：1→B，2→B，3→A，4→A；B 的所有者 2 指向 C？ 简化；TTC 循环轮次；如 3 人偏好 1:B, 2:A, 3:B；房屋 A 所有者 1、B 所有者 2、C 所有者 3；1→B（所有者 2），2→A（所有者 1），形成环 1↔2，交换；3 指向 B 但 B 已被锁定？ 移除后 3 得 C 或剩 C；结果 1 得 B、2 得 A、3 得 C；帕累托有效；TTC 策略防。<strong>择校与肾脏交换</strong>：肾脏交换：2 对患者—供体，互补配对形成 2 环，双方匹配；若 3 对需 3 环；非定向供体启动链；肾脏交换的匹配：无价格、伦理；算法需最大化匹配数、同时性；择校 DA：真实申报、优先权；公平：优先权、平权、配额；波士顿机制不策略防，学生可能策略申报；DA 减少博弈；匹配与市场设计：Roth 原则；实证：纽约、波士顿改革；匹配规模与计算。<strong>常见误区</strong>：稳定=有效；DA 对所有人最优；TTC 无产权；策略防=公平。<strong>总结</strong>：DA 与 TTC 算例展示稳定、策略防与效率特性，市场设计需结合产权、公平、伦理与算法。</p>
+<h2 id="section-4">例子</h2>
+<p><strong>医院—住院医匹配（NRMP）</strong>：美国住院医匹配、DA 算法、农村医院空缺；英国、日本；医生分配。<strong>择校改革</strong>：纽约高中匹配、波士顿机制改革、芝加哥、新奥尔良；教育券、公平与优先权；学校选择。<strong>肾脏交换</strong>：美国肾脏交换网络、非定向供体、配对链、伦理与法律；肾脏移植匹配算法（UNOS）；器官捐赠。<strong>其他市场设计</strong>：难民安置、教师分配、奖学金分配、器官配对；Roth 的市场设计；匹配实证与政策。<strong>常见错误</strong>：稳定=帕累托有效；DA 对所有人最优；TTC 无产权。<strong>总结</strong>：NRMP、择校、肾脏交换与其他案例说明，匹配理论指导无价格市场设计，需权衡稳定、策略防、效率、公平与伦理。</p>
+<h2 id="section-5">常见误区</h2>
+<ol>
+<li><strong>稳定就是帕累托有效</strong>：稳定匹配可能非帕累托有效；TTC 在产权约束下保证帕累托有效，选择机制需明确目标。</li>
+<li><strong>学生提议 DA 对所有人最优</strong>：学生提议 DA 对学生最优、对学校最差；学校提议 DA 相反，且不策略防。</li>
+<li><strong>TTC 可用于无产权择校</strong>：TTC 依赖初始产权（房屋交换），学校无产权，择校需用 DA 或其他机制。</li>
+<li><strong>策略防等于公平</strong>：策略防减少博弈，但公平取决于优先权、配额与资源分配，二者需分别评估。</li>
+</ol>
+<h2 id="section-6">本讲小结</h2>
+<ul>
+<li>Gale–Shapley 延迟接受产生稳定匹配；学生提议 DA 策略防、学生最优，学校提议 DA 相反；乡村医院定理说明稳定匹配间未匹配者集合相同。</li>
+<li>TTC 依赖初始产权，保证个体理性、帕累托有效与策略防；择校与肾脏交换需用 DA、匹配算法与伦理规则。</li>
+<li>市场设计通过厚度、安全、速度与简化克服无价格市场的拥挤与策略问题，需权衡策略防、公平、效率与伦理，并以实证评估改革效果。</li>
+</ul>
+</div> <section class="curriculum-panel curriculum-assessment-section" aria-labelledby="practice-heading"> <h2 id="practice-heading">练习与参考答案</h2> <p class="curriculum-meta"> 先独立作答，再展开参考答案与评分要点自评。答案由 AI 生成并经算术与双语复算，仅作学习反馈，不构成学分、认证或学位。 </p> <details class="curriculum-assessment" open> <summary> <span class="curriculum-code">P4-601-Q11</span> <span>概念辨析 · 2 星 · 5 分钟</span> </summary> <div class="curriculum-question"><p>Gale–Shapley 延迟接受算法的稳定匹配与策略防性是什么？TTC 的性质与局限是什么？择校与肾脏交换如何运用匹配理论？</p>
+</div> <div class="curriculum-answer-block"> <h3>参考答案</h3> <div><p>稳定匹配：不存在双方都更偏好彼此而非现匹配的私奔对；Gale–Shapley 延迟接受（DA）：学生提议 DA 给出学生最优、学校最差稳定匹配，且对学生策略防；学校提议 DA 相反且不策略防；乡村医院定理：所有稳定匹配中未匹配者集合相同。TTC：每人指向最想要房屋、房屋指向所有者形成环，环内交换并移除重复；保证个体理性、帕累托有效、策略防；依赖初始产权（房屋交换），学校无产权故不能直接用于择校。择校：学生提议 DA、优先权、配额与公平；波士顿机制不策略防；纽约/波士顿改革。肾脏交换：患者—供体配对、相容环与链、非定向供体，禁止器官买卖，算法最大化匹配数并保证同时性。市场设计：厚度、安全、速度、简化；需权衡策略防、公平、效率与伦理。</p>
+</div> <h3>评分要点</h3> <div><p>DA/稳定/策略防（2 分）；TTC（1.5 分）；择校（1 分）；肾脏交换/市场设计（1.5 分）。</p>
+</div> <h3>常见错误</h3> <div><p>认为稳定匹配即帕累托有效、学生提议 DA 对所有人最优，或认为 TTC 可直接用于无产权择校。</p>
+</div> </div> </details><details class="curriculum-assessment"> <summary> <span class="curriculum-code">P4-601-Q12</span> <span>计算与推导 · 1 星 · 3 分钟</span> </summary> <div class="curriculum-question"><p>3 名学生申报同一所学校 A，A 仅 1 个名额，B 有 2 个名额，所有学生偏好 A&gt;B。学生提议 DA 的录取结果是什么？</p>
+</div> <div class="curriculum-answer-block"> <h3>参考答案</h3> <div><p>首轮 3 人申请 A，A 按优先权保留 1 人、拒绝 2 人；2 名被拒者申请 B 并被录取；结果：1 人去 A、2 人去 B。</p>
+</div> <h3>评分要点</h3> <div><p>A 录取 1 人（2 分）；2 人去 B（2 分）；无未匹配（2 分）。</p>
+</div> <h3>常见错误</h3> <div><p>认为 A 拒绝的 2 人无处可去，或让 A 录取 2 人超过容量。</p>
+</div> </div> </details> </section> <nav class="curriculum-pager" aria-label="讲次导航"> <a href="/courses/p4-601/5/">← 05 · 拍卖理论：单物品、多物品与机制比较</a> <a href="/courses/p4-601/7/">07 · 贝叶斯说服与信息设计 →</a> </nav> <p class="curriculum-meta"> <a href="/courses/p4-601/">查看课程主页、图库与审校记录</a> </p> </div> </article> <script>
+    (() => {
+      const box = document.querySelector('.curriculum-progress');
+      if (!box) return;
+      const key = '51invest-progress';
+      const id = box.dataset.course + '#' + box.dataset.session;
+      const btn = document.getElementById('curriculum-progress-toggle');
+      const status = document.getElementById('curriculum-progress-status');
+      const read = () => { try { const v = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+      const render = () => {
+        const done = read().includes(id);
+        btn.textContent = done ? box.dataset.doneLabel : box.dataset.todoLabel;
+        btn.setAttribute('aria-pressed', String(done));
+        const list = read();
+        status.textContent = list.length + ' / ' + (box.dataset.savedLabel || '');
+      };
+      btn.addEventListener('click', () => {
+        let list = read();
+        list = list.includes(id) ? list.filter(x => x !== id) : list.concat(id);
+        try { localStorage.setItem(key, JSON.stringify(list)); } catch {}
+        render();
+      });
+      render();
+    })();
+  </script>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div class="footer-brand"> <span class="footer-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="28px" width="28" height="28" alt class="mascot" loading="lazy" decoding="async"></span> <div> <strong>巫妖投资 51Invest</strong> <p class="footer-note">非商业免费知识站。每篇标出来源与口径；这里没有投资建议。审校为 AI-only，不冒充人工签字或外部同行评议。</p> </div> </div> <nav class="footer-links" aria-label="页脚链接"> <a href="https://51invest.com/">首页</a><a href="https://51invest.com/contents/">内容地图</a><a href="https://51invest.com/topics/">主题聚合</a><a href="https://51invest.com/glossary/">术语表</a><a href="https://51invest.com/search/">搜索</a><a href="https://charts.51invest.com/">图表</a><a href="/">课程</a><a href="https://ai.51invest.com/">AI 工具</a><a href="https://51invest.com/image-credits/">图片来源</a><a href="https://51invest.com/about/">关于</a><a href="https://51invest.com/method/">方法</a><a href="https://51invest.com/corrections/">更正</a><a href="https://51invest.com/privacy/">隐私</a><a href="https://nav.51invest.com/">导航</a> </nav> </div> </footer> <nav class="core-mobile-nav" aria-label="快捷导航"> <a class="core-mobile-link" href="https://51invest.com/" aria-label="首页" title="首页"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>    <path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9"></path><path d="M9 20v-6h6v6"></path>             </svg> <span>首页</span> </a><a class="core-mobile-link" href="https://economics.51invest.com/" aria-label="经济学" title="经济学"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>经济学</span> </a><a class="core-mobile-link active" href="/" aria-current="page" aria-label="课程" title="课程"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"></path><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>               </svg> <span>课程</span> </a><a class="core-mobile-link" href="https://charts.51invest.com/" aria-label="图表" title="图表"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>图表</span> </a><a class="core-mobile-link" href="https://ai.51invest.com/" aria-label="AI 工具" title="AI 工具"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>                <path d="M9 3h6"></path><path d="M10 3v5L5 17a3 3 0 0 0 2.6 4h8.8a3 3 0 0 0 2.6-4L14 8V3"></path><path d="M7 15h10"></path> </svg> <span>AI 工具</span> </a> </nav><script type="module">var e=document.documentElement,t=[`auto`,`light`,`dark`],n=matchMedia(`(prefers-color-scheme: dark)`),r=()=>{let t=e.dataset.themeMode;return t===`light`||t===`dark`?t:`auto`},i=()=>{let e=location.hostname.toLowerCase();return e===`51invest.com`||e.endsWith(`.51invest.com`)?`; Domain=.51invest.com`:``},a=e=>{try{localStorage.setItem(`51invest-theme`,e)}catch{}try{let t=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-theme=${e}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${t}`}catch{}},o=e=>{document.querySelectorAll(`[data-theme-toggle]`).forEach(t=>{let n=t.dataset[`label${e[0].toUpperCase()}${e.slice(1)}`];n&&(t.setAttribute(`aria-label`,n),t.setAttribute(`title`,n))})},s=t=>{e.dataset.themeMode=t,e.dataset.theme=t===`auto`?n.matches?`dark`:`light`:t,a(t),o(t)};o(r()),document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{e.addEventListener(`click`,()=>{s(t[(t.indexOf(r())+1)%t.length])})}),n.addEventListener(`change`,()=>{r()===`auto`&&(e.dataset.theme=n.matches?`dark`:`light`)}),document.querySelectorAll(`[data-language-link]`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.languageLink;if(t===`zh`||t===`en`){try{localStorage.setItem(`51invest-language`,JSON.stringify(t))}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-language=${t}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${e}`}catch{}}})});</script> </body> </html>
